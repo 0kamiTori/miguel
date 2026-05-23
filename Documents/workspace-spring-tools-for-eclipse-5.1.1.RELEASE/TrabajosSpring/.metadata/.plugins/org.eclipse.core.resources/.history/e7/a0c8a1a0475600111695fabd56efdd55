@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>TrabajosSpring - Clubes</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f6f8; }
+        h1 { color: #2c3e50; }
+        .nav { display: flex; gap: 15px; margin-top: 20px; flex-wrap: wrap; }
+        .nav a {
+            display: block; padding: 15px 25px; background: #3498db;
+            color: white; text-decoration: none; border-radius: 8px;
+            font-size: 16px; font-weight: bold;
+        }
+        .nav a:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+    <h1>⚽ Sistema de Gestión de Clubes</h1>
+    <p>Bienvenido al sistema. Selecciona una sección para gestionar:</p>
+    <div class="nav">
+        <a th:href="@{/clubes}">🏟️ Clubes</a>
+        <a th:href="@{/entrenadores}">👨‍💼 Entrenadores</a>
+        <a th:href="@{/jugadores}">🏃 Jugadores</a>
+        <a th:href="@{/asociaciones}">🏢 Asociaciones</a>
+        <a th:href="@{/competiciones}">🏆 Competiciones</a>
+    </div>
+</body>
+</html>

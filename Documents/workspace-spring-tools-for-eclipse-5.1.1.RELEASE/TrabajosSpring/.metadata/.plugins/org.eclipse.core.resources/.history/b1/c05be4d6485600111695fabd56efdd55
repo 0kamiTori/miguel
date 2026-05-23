@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Asociación</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f6f8; }
+        h1 { color: #2c3e50; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; color: #555; }
+        input { width: 100%; max-width: 400px; padding: 8px; border: 1px solid #ccc; border-radius: 5px; font-size: 14px; }
+        button { padding: 10px 25px; background: #27ae60; color: white; border: none; border-radius: 5px; font-size: 15px; cursor: pointer; }
+        button:hover { background: #219a52; }
+        a { color: #777; text-decoration: none; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <a th:href="@{/asociaciones}">← Volver a Asociaciones</a>
+    <h1 th:text="${asociacion.id == null ? 'Nueva Asociación' : 'Editar Asociación'}">Formulario</h1>
+
+    <form th:action="@{/asociaciones/guardar}" method="post" th:object="${asociacion}">
+        <input type="hidden" th:field="*{id}" />
+        <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" th:field="*{nombre}" placeholder="Ej: FCF" required />
+        </div>
+        <div class="form-group">
+            <label>País</label>
+            <input type="text" th:field="*{pais}" placeholder="Ej: Colombia" />
+        </div>
+        <div class="form-group">
+            <label>Presidente</label>
+            <input type="text" th:field="*{presidente}" placeholder="Ej: Ramón Jesurún" />
+        </div>
+        <button type="submit">Guardar</button>
+    </form>
+</body>
+</html>

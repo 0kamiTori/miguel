@@ -1,0 +1,3 @@
+spring.application.name=TrabajosSpring
+server.port=8112
+

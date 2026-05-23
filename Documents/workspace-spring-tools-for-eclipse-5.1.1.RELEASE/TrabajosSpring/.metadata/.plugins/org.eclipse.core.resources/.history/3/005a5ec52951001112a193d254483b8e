@@ -1,0 +1,5 @@
+package com.trabajosspring.app.entidades;
+
+public class Jugador {
+
+}
